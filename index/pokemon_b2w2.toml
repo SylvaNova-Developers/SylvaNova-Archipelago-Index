@@ -1,0 +1,6 @@
+name = "Pokemon Black 2 and White 2"
+home = "https://github.com/Voltar1a/B2W2-Archipelago"
+default_url = "https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v{{version}}/pokemon_b2w2.apworld"
+
+[versions]
+"0.1.7" = {}
