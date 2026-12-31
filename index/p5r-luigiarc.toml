@@ -1,0 +1,6 @@
+name = "Persona 5 Royal (luigiarc)"
+home = "https://github.com/LuigiARC/Persona5AP.Client"
+default_url = "https://github.com/LuigiARC/Persona5AP.Client/releases/download/V{{version}}/p5r-luigiarc.apworld"
+
+[versions]
+"0.3.5" = {}
